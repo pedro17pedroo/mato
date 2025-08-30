@@ -1,0 +1,17 @@
+{
+  "common": {
+    "welcome": "Bem-vindo ao Mato",
+    "language": "Idioma",
+    "dashboard": "Painel",
+    "projects": "Projetos",
+    "settings": "Configurações",
+    "profile": "Perfil",
+    "logout": "Sair"
+  },
+  "auth": {
+    "signin": "Entrar",
+    "signout": "Sair",
+    "error": "Erro de autenticação",
+    "verifyRequest": "Verificar solicitação"
+  }
+}

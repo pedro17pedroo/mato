@@ -1,0 +1,17 @@
+{
+  "common": {
+    "welcome": "Welcome to Mato",
+    "language": "Language",
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "auth": {
+    "signin": "Sign In",
+    "signout": "Sign Out",
+    "error": "Authentication Error",
+    "verifyRequest": "Verify Request"
+  }
+}
